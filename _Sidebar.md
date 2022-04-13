@@ -1,4 +1,4 @@
-#### [SOLVER](home)
+## [SOLVER](home)
 
 **1️⃣ 기획**
 - [리포트 기획서](report)
